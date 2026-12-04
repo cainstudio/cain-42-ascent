@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ascent",
+ "files": {
+  "ASCENT_GATE.json": "83640bad2437120455b2192f7c38413cb26f01276b86e723dcd6c27ec9707fc6",
+  "ASCENT_PREREGISTRATION.json": "6118faae6904a04fa6b0486b7e27e2b1cb9fd400eb7c38f223a1bbd07dd49188",
+  "ASCENT_ROWS.json": "a71c71e62bc0699e4d15e10597a4f9ee77e9db6d9c169960cb8e78e9e5b360db",
+  "ASCENT_REPORT.json": "8cc3003a519c981580aaf0fdab54fe08e43545c59eabfddf6449906952242288",
+  "ASCENT_RAW.json": "2dd5f30bfeda1cc7f58dc768fa9a8282c8cc865cae287ead545e574a6a80a940",
+  "SALTS.commitment.json": "e985097c209aafba7d403d3c1c387d955616a0ab8d5bfada5d9a45cc2f9543e7",
+  "SALTS.revealed.json": "4bcffe1d9275d2d575da1391f50e25166e7e21a9c2bdf3e1df6f19573961cf9c",
+  "ASCENT_TAMPER.json": "49db3b7cb83a8197babf6ab8431b53e6fefe8ab068193c67e352e5cd0094a97c"
+ },
+ "count": 8
+}
